@@ -1,0 +1,21 @@
+/* Thornbanner page shell: the whole game is one canvas, letterboxed. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10141f; height: 100%; }
+body {
+  display: flex; align-items: center; justify-content: center;
+  font-family: Georgia, "Times New Roman", serif; color: #e8ddc4;
+  background: radial-gradient(1200px 700px at 50% 38%, #232d47 0%, #10141f 70%);
+}
+#stage { position: relative; line-height: 0; }
+canvas#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto; display: block; cursor: pointer;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px #3a4560;
+  border-radius: 6px; background: #1b2436;
+}
+#fallback {
+  position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%);
+  width: min(92%, 900px); margin: 0; text-align: center; line-height: 1.45;
+  font-size: 15px; color: #cfc3a5; pointer-events: none; display: none;
+}
+</style>
