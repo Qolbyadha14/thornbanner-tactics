@@ -4,7 +4,9 @@ html, body { margin: 0; padding: 0; background: #10141f; height: 100%; }
 body {
   display: flex; align-items: center; justify-content: center;
   font-family: Georgia, "Times New Roman", serif; color: #e8ddc4;
-  background: radial-gradient(1200px 700px at 50% 38%, #232d47 0%, #10141f 70%);
+  background:
+    radial-gradient(900px 520px at 32% 30%, rgba(255, 190, 110, 0.14) 0%, rgba(255, 190, 110, 0) 60%),
+    radial-gradient(1200px 700px at 50% 38%, #2b3552 0%, #10141f 72%);
 }
 #stage { position: relative; line-height: 0; }
 canvas#game {
